@@ -57,7 +57,7 @@ const ASTHMA_MODULE = {
 
 const PARTS = [
     { id: 'emergency', name: 'الطوارئ', note: 'اللي بيوصلك في الاستقبال', modules: EMERGENCY.concat(EMERGENCY_B) },
-    { id: 'internal', name: 'الباطنة', note: 'الأمراض المزمنة والشائعة', modules: [ASTHMA_MODULE] },
+    { id: 'internal', name: 'الباطنة', note: 'الأمراض المزمنة والشائعة', modules: [ASTHMA_MODULE].concat(INTERNAL) },
     { id: 'surgery', name: 'الجراحة', note: 'قريبًا', modules: [] },
     { id: 'obgyn', name: 'النساء والتوليد', note: 'قريبًا', modules: [] },
     { id: 'pediatrics', name: 'الأطفال', note: 'قريبًا', modules: [] },

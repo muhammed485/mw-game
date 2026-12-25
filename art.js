@@ -42,6 +42,13 @@ const BASE = {
     paddles: `<circle cx="32" cy="38" r="16"/><circle cx="32" cy="38" r="7" stroke="${SEA}"/><circle cx="64" cy="38" r="16"/><circle cx="64" cy="38" r="7" stroke="${SEA}"/><path d="M26 54l-6 22M70 54l6 22"/>`,
     head: `<circle cx="48" cy="36" r="23"/><path d="M38 59v17M58 59v17"/>`,
     ear: `<path d="M62 20c-16-7-30 2-30 20 0 16 11 22 11 32 0 9 11 11 15 2"/><path d="M54 34c-7-2-13 2-13 10" stroke="${SEA}"/>`,
+    kidney: `<path d="M40 16C24 16 14 28 14 44s10 28 26 28c10 0 13-8 13-16V32c0-8-3-16-13-16z"/><path d="M46 34c9-3 16 1 18 8" stroke="${SEA}"/>`,
+    liver: `<path d="M12 34c16-11 38-13 56-7 9 3 12 11 7 18-7 11-22 19-37 21-9 1-15-4-17-13-2-8-2-13-9-19z"/><path d="M42 40c7 5 9 12 7 21" stroke="${SEA}"/>`,
+    sugar: `<path d="M28 36h26v26H28z"/><path d="M28 36l11-9h26l-11 9M54 36l11-9v26l-11 9" stroke="${SEA}"/>`,
+    gland: `<path d="M48 18c-11 0-17 6-17 13 0 9 8 13 17 13s17-4 17-13c0-7-6-13-17-13z"/><path d="M48 44v30M39 27c-6 5-6 15 0 20M57 27c6 5 6 15 0 20" stroke="${SEA}"/>`,
+    bone: `<path d="M36 24a9 9 0 1 0-9 9l28 28a9 9 0 1 0 9 9 9 9 0 1 0 9-9L45 33a9 9 0 1 0-9-9z"/>`,
+    scale: `<rect x="16" y="30" width="64" height="40" rx="9"/><path d="M32 54a16 16 0 0 1 32 0" stroke="${SEA}"/><path d="M48 54l10-10" stroke="${TERRA}"/><path d="M34 40h28" stroke="${SEA}"/>`,
+    foot: `<path d="M34 78c-8 0-12-6-12-14 0-9 4-14 4-24 0-11 6-18 15-18s14 7 14 17c0 6-2 10-2 16 0 7 5 9 5 15 0 5-3 8-8 8z"/><path d="M40 30c4 3 4 9 0 12" stroke="${SEA}"/>`,
 };
 
 const ACCENT = {
