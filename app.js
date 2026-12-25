@@ -58,9 +58,9 @@ const ASTHMA_MODULE = {
 const PARTS = [
     { id: 'emergency', name: 'الطوارئ', note: 'اللي بيوصلك في الاستقبال', modules: EMERGENCY.concat(EMERGENCY_B) },
     { id: 'internal', name: 'الباطنة', note: 'الأمراض المزمنة والشائعة', modules: [ASTHMA_MODULE].concat(INTERNAL) },
-    { id: 'surgery', name: 'الجراحة', note: 'قريبًا', modules: [] },
-    { id: 'obgyn', name: 'النساء والتوليد', note: 'قريبًا', modules: [] },
-    { id: 'pediatrics', name: 'الأطفال', note: 'قريبًا', modules: [] },
+    { id: 'surgery', name: 'الجراحة', note: 'الجراحات الشائعة', modules: [] },
+    { id: 'obgyn', name: 'النساء والتوليد', note: 'الحمل والولادة', modules: [] },
+    { id: 'pediatrics', name: 'الأطفال', note: 'أمراض الأطفال الشائعة', modules: [] },
 ];
 
 const HINT_CAP = 3;
@@ -232,6 +232,8 @@ function partDone(part) {
 }
 
 function partOpen(partIndex) {
+    const part = PARTS[partIndex];
+    if (!part || part.modules.length === 0) return false;
     if (partIndex === 0) return true;
     return partDone(PARTS[partIndex - 1]);
 }
@@ -498,9 +500,10 @@ function hintSheetHTML(module, levelIndex, level) {
 
 function homeHTML() {
     const rows = PARTS.map((part, index) => {
-        const open = partOpen(index);
+        const empty = part.modules.length === 0;
+        const open = !empty && partOpen(index);
         const progress = partProgress(part);
-        const state = !open ? 'مقفول' : progress.total === 0 ? 'قريبًا' : `${progress.done} من ${progress.total}`;
+        const state = empty ? 'قريبًا' : !open ? 'مقفول' : `${progress.done} من ${progress.total}`;
         return `<button type="button" class="row${open ? '' : ' is-locked'}" data-action="part" data-i="${index}"${open ? '' : ' disabled'}>
             <span class="row-main"><span class="row-name">${part.name}</span><span class="row-note">${part.note}</span></span>
             <span class="row-state">${state}</span>

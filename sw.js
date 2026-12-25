@@ -1,5 +1,5 @@
 /* Offline shell for the medical word game. */
-const CACHE = 'mw-game-v3';
+const CACHE = 'mw-game-v4';
 const SHELL = ['./', 'index.html', 'style.css', 'content-a.js', 'content-b.js', 'content-c.js', 'art.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (event) => {
