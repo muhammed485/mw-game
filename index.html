@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لعبة الكلمات الطبية — الربو</title>
+<meta name="description" content="لعبة كلمات طبية: كل كلمة بتحلها بتفتح معلومة.">
+<meta name="theme-color" content="#4d3533">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+    <header class="brand">
+        <h1>الربو</h1>
+        <p class="fact">لعبة كلمات طبية · 4 مراحل</p>
+    </header>
+    <p class="intro">أربع مراحل قصيرة: الأعراض، المحفزات، العلاج، والمتابعة. كل كلمة بتحلها بتفتح معلومة طبية تحتها.</p>
+    <main id="app"></main>
+</div>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+}
+</script>
+</body>
+</html>
