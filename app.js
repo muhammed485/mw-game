@@ -59,8 +59,8 @@ const PARTS = [
     { id: 'emergency', name: 'الطوارئ', note: 'اللي بيوصلك في الاستقبال', modules: EMERGENCY.concat(EMERGENCY_B) },
     { id: 'internal', name: 'الباطنة', note: 'الأمراض المزمنة والشائعة', modules: [ASTHMA_MODULE].concat(INTERNAL) },
     { id: 'surgery', name: 'الجراحة', note: 'الجراحات الشائعة', modules: SURGERY },
-    { id: 'obgyn', name: 'النساء والتوليد', note: 'الحمل والولادة', modules: [] },
-    { id: 'pediatrics', name: 'الأطفال', note: 'أمراض الأطفال الشائعة', modules: [] },
+    { id: 'obgyn', name: 'النساء والتوليد', note: 'الحمل والولادة', modules: OBGYN },
+    { id: 'pediatrics', name: 'الأطفال', note: 'أمراض الأطفال الشائعة', modules: PEDIATRICS },
 ];
 
 const HINT_CAP = 3;
